@@ -1,0 +1,6 @@
+[09:05:39] Processing SKU 123
+[09:05:40] Error: 400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions
+[09:29:15] Processing SKU: 12
+[09:29:15] Retry 1/2 after error: 400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions
+[09:29:17] Retry 2/2 after error: 400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions
+[09:29:20] Error: 400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions

@@ -1,0 +1,17 @@
+[10:10:23] Processing SKU: 23
+[10:11:00] API call completed in 36.3s
+[10:11:00] Saved JSON: output/2026-02-05/json/23.json
+[10:11:27] Exported CSV: output/2026-02-05/csv/lulu_export_freshfood_20260205_1011.csv
+[10:31:52] Processing SKU: 23
+[10:32:57] API call completed in 64.5s
+[10:32:57] Saved JSON: output/2026-02-05/json/23.json
+[10:33:47] Deleted record 2
+[10:46:18] Batch row 0 error: No images found
+[10:46:18] Batch row 1 error: No images found
+[10:48:43] Processing SKU: 2578972_ea
+[10:48:58] API call completed in 15.2s
+[10:48:58] Saved JSON: output/2026-02-05/json/2578972_ea.json
+[10:50:49] Exported CSV: output/2026-02-05/csv/lulu_export_freshfood_20260205_1050.csv
+[10:53:46] Processing SKU: 2578972_ea
+[10:54:34] API call completed in 47.7s
+[10:54:34] Saved JSON: output/2026-02-05/json/2578972_ea.json

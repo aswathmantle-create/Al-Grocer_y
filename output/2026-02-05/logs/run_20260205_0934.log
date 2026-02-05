@@ -1,0 +1,6 @@
+[09:34:53] Processing SKU: 2613525_ea
+[09:34:53] Retry 1/2 after error: 400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions
+[09:34:55] Retry 2/2 after error: 400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions
+[09:34:58] Error: 400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions
+[09:44:24] Processing SKU: 2613525_ea
+[09:44:25] Error: API Error 400: {"error":{"message":"Failed to deserialize the JSON body into the target type: messages[1]: unknown variant `image_url`, expected `text` at line 1 column 1895520","type":"invalid_request_error","param":null,"code":"invalid_request_error"}}
